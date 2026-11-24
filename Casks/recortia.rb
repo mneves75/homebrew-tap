@@ -1,6 +1,6 @@
 cask "recortia" do
-  version "0.12.4"
-  sha256 "c36ea76bc3e7ad83acb1074d79c2101cedf611a5e450b8f6d8315cd11b5c8710"
+  version "0.16.0"
+  sha256 "9c3e412fa93ef97389a23de359da9ccfc0f2d53899c824b78a1c4bd41ba8923d"
 
   url "https://github.com/mneves75/recortia/releases/download/v#{version}/Recortia-#{version}.dmg"
   name "Recortia"
@@ -14,7 +14,7 @@ cask "recortia" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :sequoia
+  depends_on macos: ">= :tahoe"
 
   app "Recortia.app"
 
