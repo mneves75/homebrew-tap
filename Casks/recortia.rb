@@ -1,6 +1,6 @@
 cask "recortia" do
-  version "0.16.0"
-  sha256 "9c3e412fa93ef97389a23de359da9ccfc0f2d53899c824b78a1c4bd41ba8923d"
+  version "0.27.0"
+  sha256 "7ec04b3214e2762fbb836b29717081c6e6e92cb2ea387c04e20bb890f145be67"
 
   url "https://github.com/mneves75/recortia/releases/download/v#{version}/Recortia-#{version}.dmg"
   name "Recortia"
