@@ -15,15 +15,18 @@ brew tap mneves75/tap
 | `hay` | Ranked grep for coding agents: ripgrep's matches, reordered | Pre-built binary |
 | `healthsync` | Secure sync of Apple HealthKit data between iPhone and Mac | Pre-built binary |
 | `ffts-grep` | Fast full-text search file indexer using SQLite FTS5 | From source (Rust) |
+| `bloodtable` | Instant local CSV, SQLite, Arrow, and Parquet viewer, CLI, and MCP server | Pre-built binary (arm64) |
 
 ## Available Casks
 
 | Cask | Description |
 |------|-------------|
 | `recortia` | Local-first macOS screenshot tool with secure redaction and on-device OCR (Apple Silicon, macOS 15+) |
+| `bloodcut` | Fast native macOS video clipper in Blood with simultaneous hover-to-preview cuts (Apple Silicon, macOS 15+) |
 
 ```bash
 brew install --cask mneves75/tap/recortia
+brew install --cask mneves75/tap/bloodcut
 ```
 
 The DMG is Developer ID signed and notarized; its SHA-256 matches the
@@ -51,6 +54,12 @@ brew install mneves75/tap/healthsync
 
 ```bash
 brew install mneves75/tap/ffts-grep
+```
+
+### bloodtable
+
+```bash
+brew install mneves75/tap/bloodtable
 ```
 
 ## Upgrade
