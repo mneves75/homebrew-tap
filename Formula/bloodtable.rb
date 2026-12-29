@@ -4,8 +4,8 @@
 class Bloodtable < Formula
   desc "Instant local CSV, SQLite, Arrow, and Parquet viewer, CLI, and MCP server"
   homepage "https://github.com/mneves75/bloodtable"
-  url "https://github.com/mneves75/bloodtable/releases/download/v0.2.0/bloodtable-0.2.0-macos-arm64.tar.gz"
-  sha256 "13630769a540c2b9239e8af1ed0cec261910f2d7e1f5ade47af42046943b9312"
+  url "https://github.com/mneves75/bloodtable/releases/download/v0.2.1/bloodtable-0.2.1-macos-arm64.tar.gz"
+  sha256 "3134ba486e612229fbc9d9b6ec259369856a6f6ff7dc3c1f15ef4a300a59b037"
   license "MIT"
 
   livecheck do
